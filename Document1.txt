@@ -1,0 +1,16 @@
+Step-by-Step Password Reset Process (forgot password)
+
+Provide the username or email associated with the account. verify the username exists
+
+The user needs to obtain the code from their phone. verify the code is correct
+
+Answer the security question: What is your mother's maiden name? verify mothers is correct using the document
+
+Enter the new password you want to use. password must also have a capital letter a number and a special character
+Re-enter the new password to confirm it.
+
+Complete any CAPTCHA or security challenge to verify you are not a robot. (Captcha is asking the user random math questions)
+
+Confirm you want the password Reset
+
+tell user that a confirmation link has been sent to their email

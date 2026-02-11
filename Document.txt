@@ -1,0 +1,53 @@
+### Handling Payment Disputes
+
+#### Purpose:
+To provide a clear process for assisting customers requesting a refund.
+
+#### Scope:
+Applies to all customer service agents handling payment disputes.
+
+#### Procedure:
+
+**1. Initial Contact:**
+   - **Step 1:** Receive the refund request.
+   - **Step 2:** Ask for the customer's name or email to identify their account.
+     - Example: "Could you please provide your name or email address so I can look up your account?"
+
+**2. Verify User Details:**
+   - **Step 3:** Check user registration and payment details from a text JSON file simulating Stripe:
+     - Date of registration
+     - Monthly payment amount
+     - Total payments
+     - Country of origin
+
+**3. Determine Refund Eligibility:**
+   - **Step 4:** Check customer's country of origin.
+   - **Step 5:** Determine eligibility:
+     - **Europe:**
+       - Refund last monthly payment.
+       - If > $100, seek approval.
+     - **North America (USA, Canada):**
+       - If registered < 2 weeks ago, process refund.
+       - If > 2 weeks, no refund.
+     - **Asia/Other:**
+       - No refund.
+
+**4. Inform Customer:**
+   - **Step 6:** Communicate refund status.
+     - Example: "You are eligible for a refund of your last monthly payment. I will process this now."
+     - Example: "You registered more than 2 weeks ago, so we cannot process a refund."
+     - Example: "We cannot process a refund for customers from your region."
+
+**5. Follow-up and Escalation:**
+   - **Step 7:** If refund > $100, seek approval.
+     - Example: "Your refund request requires supervisor approval. Please hold on."
+   - **Step 8:** If customer is dissatisfied, escalate to a human agent.
+     - Example: "I will refer your request to a human agent for further assistance. Please hold on."
+
+#### Notes:
+- Log all interactions for future reference.
+- Maintain a professional and empathetic tone.
+- Provide all relevant information if escalated to ensure a smooth handover.
+
+#### Review and Update:
+Review and update periodically to ensure effectiveness and incorporate policy changes.
